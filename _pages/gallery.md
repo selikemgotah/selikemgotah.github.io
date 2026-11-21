@@ -9,7 +9,6 @@ author_profile: true
   <img src="/images/gallery/Wright.jpg" alt="Wright">
   <img src="/images/gallery/Space.jpg" alt="Space">
   <img src="/images/gallery/Music.jpg" alt="Music">
-  <img src="/images/gallery/Airman%202.jpg" alt="Airman 2">
   <img src="/images/gallery/Conference%201.jpg" alt="Conference 1">
   <img src="/images/gallery/Conference%202.jpg" alt="Conference 2">
   <img src="/images/gallery/UG%20Grad.JPG" alt="UG Graduation">
