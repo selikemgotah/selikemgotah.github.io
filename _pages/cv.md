@@ -11,11 +11,11 @@ redirect_from:
 
 ## Degrees
 
-- **2024** — Ph.D. in Linguistics, New York University
-- **2023** — M.Phil. in Linguistics, New York University
-- **2019** — M.A. in Theoretical Linguistics, Southern Illinois University Carbondale
-- **2017** — M.A. in Applied Linguistics, Ohio University
-- **2014** — B.A. in Russian and Linguistics, University of Ghana
+- **2024** — Ph.D. in Linguistics, [New York University](https://as.nyu.edu/departments/linguistics.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1)
+- **2023** — M.Phil. in Linguistics, [New York University](https://as.nyu.edu/departments/linguistics.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1)
+- **2019** — M.A. in Theoretical Linguistics, [Southern Illinois University Carbondale](https://academics.siu.edu/humanities-social-sciences/linguistics/masters/)
+- **2017** — M.A. in Applied Linguistics, [Ohio University](https://www.ohio.edu/cas/linguistics/graduate)
+- **2014** — B.A. in Russian and Linguistics, [University of Ghana](https://www.ug.edu.gh/linguistics/)
 - **2013** — Diploma in Russian Language and Literature, [Pushkin State Russian Language Institute](https://www.pushkin.institute/en/)
 
 ---
