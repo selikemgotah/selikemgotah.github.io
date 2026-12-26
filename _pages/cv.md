@@ -16,7 +16,7 @@ redirect_from:
 - **2019** — M.A. in Theoretical Linguistics, Southern Illinois University Carbondale
 - **2017** — M.A. in Applied Linguistics, Ohio University
 - **2014** — B.A. in Russian and Linguistics, University of Ghana
-- **2013** — Diploma in Russian Language and Literature, Pushkin State Russian Language Institute
+- **2013** — Diploma in Russian Language and Literature, [Pushkin State Russian Language Institute](https://www.pushkin.institute/en/)
 
 ---
 
