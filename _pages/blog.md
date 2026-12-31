@@ -7,7 +7,7 @@ author_profile: true
 
 Ideas worth exploring. Notes and perspectives worth sharing.
 
-Welcome to **Notes & Perspectives**, a personal journal exploring my life, language, science, technology, aerospace, philosophy, leadership, and the ideas shaping our world. This blog is a space for thoughtful reflections, research-based discussions, and insights gained through continuous learning.
+Welcome to **Notes & Perspectives**, a personal journal exploring my life, language, music, aerospace, philosophy, leadership, and ideas shaping our world. This blog is a space for thoughtful reflections, research-based discussions, and insights gained through continuous learning.
 
 ## Inaugural Post
 
