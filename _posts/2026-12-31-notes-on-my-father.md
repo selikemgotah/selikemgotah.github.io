@@ -10,7 +10,7 @@ tags:
 
 My father served as the Botoku District Pastor of the E.P. Church, Ghana, from October 2009 to October 2013. I was an undergraduate student who spent my holidays without undertaking any 'attachments' (internships). I would return to Botoku to spend time with my parents, work on my father's small farm, play the keyboard at the Botoku E.P. Church, and accompany my father to other congregations in the district.
 
-In my first year, I spent a lot of time with a Mawulian (secondary school) brother and friend, who was managing his mother's store. We had great conversations about a variety of things. I also volunteered to teach at the local Junior High School during my long vacation in 2012. This was the only task I did during my undergraduate years that bore a close resemblance to an 'attachment'.
+In my first year, I spent a lot of time with a Mawulian (secondary school) brother and friend who was managing his mother's store. We had great conversations about a variety of things. I also volunteered to teach at the local Junior High School during my long vacation in 2012. This was the only task I did during my undergraduate years that bore a close resemblance to an 'attachment'.
 
 Botoku had no mobile network coverage at the time. I would travel to Kpando on market days to use an internet café. That was how I checked MIS Web, a University of Ghana site, for my grades. Frustrated by the stark contrast between life in Accra and life in Botoku as regards internet access, I wrote a letter, appealing to MTN for an extension of their network coverage to Botoku, a letter I never sent. I do not remember why…
 
