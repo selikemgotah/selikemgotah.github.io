@@ -1,5 +1,5 @@
 ---
-title: "Notes on My Father"
+title: "Notes on My Father: The Gift of Books"
 date: 2026-12-31
 permalink: /posts/2026/12/notes-on-my-father/
 tags:
